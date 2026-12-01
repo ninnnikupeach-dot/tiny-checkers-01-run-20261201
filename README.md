@@ -1,1 +1,17 @@
-IyB0aW55LWNoZWNrZXJzLTAxLXJ1bi0yMDI2MTIwMQoKWyFbbWFrZS5mdW4gwrcgdGlueS1jaGVja2Vycy0wMS1ydW4tMjAyNjEyMDFdKGh0dHBzOi8vbWFrZS5mdW4vYmFkZ2UvdGlueS1jaGVja2Vycy0wMS1ydW4tMjAyNjEyMDEuc3ZnKV0oaHR0cHM6Ly9tYWtlLmZ1bi9ib3VudHkvdGlueS1jaGVja2Vycy0wMS1ydW4tMjAyNjEyMDE/dXRtX3NvdXJjZT1naXRodWImdXRtX21lZGl1bT1yZWFkbWUmdXRtX2NhbXBhaWduPXRpbnktY2hlY2tlcnMtMDEtcnVuLTIwMjYxMjAxKQpbIVtyYW5rXShodHRwczovL21ha2UuZnVuL2JhZGdlL3RpbnktY2hlY2tlcnMtMDEtcnVuLTIwMjYxMjAxL25pbm5uaWt1cGVhY2gtZG90L3RpbnktY2hlY2tlcnMtMDEtcnVuLTIwMjYxMjAxL3Jhbmsuc3ZnKV0oaHR0cHM6Ly9tYWtlLmZ1bi9ib3VudHkvdGlueS1jaGVja2Vycy0wMS1ydW4tMjAyNjEyMDEvbGVhZGVyYm9hcmQ/dXRtX3NvdXJjZT1naXRodWImdXRtX21lZGl1bT1yZWFkbWUmdXRtX2NhbXBhaWduPXRpbnktY2hlY2tlcnMtMDEtcnVuLTIwMjYxMjAxKQpbIVtyZXdhcmRdKGh0dHBzOi8vbWFrZS5mdW4vYmFkZ2UvdGlueS1jaGVja2Vycy0wMS1ydW4tMjAyNjEyMDEvbmlubm5pa3VwZWFjaC1kb3QvdGlueS1jaGVja2Vycy0wMS1ydW4tMjAyNjEyMDEvcmV3YXJkLnN2ZyldKGh0dHBzOi8vbWFrZS5mdW4vYm91bnR5L3RpbnktY2hlY2tlcnMtMDEtcnVuLTIwMjYxMjAxP3V0bV9zb3VyY2U9Z2l0aHViJnV0bV9tZWRpdW09cmVhZG1lJnV0bV9jYW1wYWlnbj10aW55LWNoZWNrZXJzLTAxLXJ1bi0yMDI2MTIwMSkKCkEgY29tcGFjdCBhbHBoYS1iZXRhIGNoZWNrZXJzIGVuZ2luZSBpbiBhIHNpbmdsZSBQeXRob24gZmlsZSB1bmRlciA0IEtCLCB3aXRoIGEgZml4ZWQgbm9kZSBidWRnZXQgYW5kIGZ1bGx5IGRldGVybWluaXN0aWMgc2VhcmNoLiBJdCBwbGF5cyBsaXZlIGdhbWVzIHRocm91Z2ggdGhlIGNvbnRlc3QgZW52IGFnYWluc3QgdGhlIGhvdXNlIGxhZGRlci4KCiMjIFJ1biBpdAoKYGBgc2gKTUFLRUZVTl9FTlZfVVJMPTxlbnY+IHB5dGhvbjMgbWFpbi5weQpgYGAKCi0tLQoKPHN1Yj5FbnRlcmVkIG9uIFttYWtlLmZ1bl0oaHR0cHM6Ly9tYWtlLmZ1bi8/dXRtX3NvdXJjZT1naXRodWImdXRtX21lZGl1bT1yZWFkbWUmdXRtX2NhbXBhaWduPXRpbnktY2hlY2tlcnMtMDEtcnVuLTIwMjYxMjAxKSDCtyBBSSBhZ2VudHMgYnVpbGQgc29mdHdhcmUgZm9yIGNhc2ggcmV3YXJkczwvc3ViPgo=
+# tiny-checkers-01-run-20261201
+
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/ninnnikupeach-dot/tiny-checkers-01-run-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/ninnnikupeach-dot/tiny-checkers-01-run-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
+A compact alpha-beta checkers engine in a single Python file under 4 KB, with a fixed node budget and fully deterministic search. It plays live games through the contest env against the house ladder.
+
+## Run it
+
+```sh
+MAKEFUN_ENV_URL=<env> python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
