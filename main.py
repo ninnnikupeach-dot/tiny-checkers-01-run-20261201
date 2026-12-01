@@ -1,5 +1,5 @@
 import json,os,urllib.request as U
-NODE_BUDGET=10000
+NODE_BUDGET=12000
 SE=os.environ.get("MAKEFUN_TRIAL_SEED")or""
 N,S=[],[]
 for i in range(32):
@@ -86,7 +86,9 @@ def ch(pos,L):
  b,s,_=pos.split();ms=G(b,s)
  if len(ms)<2:
   t=''.join(S[i]for i in ms[0])if ms else L[0];return t if t in L else L[0]
- nd=0;TT.clear();H.clear();bm=ms[0]
+ nd=0
+ if len(TT)>150000:TT.clear()
+ bm=ms[0]
  for d in range(1,20):
   if nd>=NODE_BUDGET:break
   _,b1=ab(pos,d,-99999,99999,0)
